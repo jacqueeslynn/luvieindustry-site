@@ -1,0 +1,49 @@
+{
+  "date": "2026-11-29",
+  "languageQuota": {
+    "en": 1,
+    "pt-BR": 1,
+    "es": 1
+  },
+  "articles": [
+    {
+      "article": "articles/field-guides/uae-spc-flooring-r10-pendulum-ptv-comparison.html",
+      "asset": "assets/articles/uae-spc-flooring-r10-pendulum-ptv-comparison.webp",
+      "sourceImage": "/Users/mac/.codex/generated_images/01a21bb4-b3e2-73b1-89a1-8486ff783252/exec-81d1653e-7001-450c-8e5b-6a9ebb22acf4.png",
+      "generator": "OpenAI imagegen",
+      "created": "2026-11-29",
+      "usage": "Original generated editorial material illustration; not a real project or test result",
+      "status": "validated"
+    },
+    {
+      "article": "pt-br/articles/field-guides/brasil-spc-estabilidade-dimensional-percentual-milimetros.html",
+      "asset": "assets/articles/brasil-spc-estabilidade-dimensional-percentual-milimetros.webp",
+      "sourceImage": "/Users/mac/.codex/generated_images/01a21bb4-b3e2-73b1-89a1-8486ff783252/exec-e8afd016-a5c7-4fc0-b4f6-cff9449bb9df.png",
+      "generator": "OpenAI imagegen",
+      "created": "2026-11-29",
+      "usage": "Original generated editorial material illustration; not a real project or test result",
+      "status": "validated"
+    },
+    {
+      "article": "es/articles/field-guides/mexico-pisos-clases-23-33-42-comparacion.html",
+      "asset": "assets/articles/mexico-pisos-clases-23-33-42-comparacion.webp",
+      "sourceImage": "/Users/mac/.codex/generated_images/01a21bb4-b3e2-73b1-89a1-8486ff783252/exec-dbd5fe64-53db-49a1-a368-b1bb42812d9b.png",
+      "generator": "OpenAI imagegen",
+      "created": "2026-11-29",
+      "usage": "Original generated editorial material illustration; not a real project or test result",
+      "status": "validated"
+    }
+  ],
+  "validation": {
+    "seo": true,
+    "localizedArchives": true,
+    "translationNormalization": true,
+    "productHierarchy": true,
+    "publishingTests": true,
+    "visualWidths": [
+      1440,
+      390
+    ],
+    "homepageChanges": false
+  }
+}
