@@ -1,0 +1,49 @@
+{
+  "date": "2026-11-30",
+  "languageQuota": {
+    "en": 1,
+    "pt-BR": 1,
+    "es": 1
+  },
+  "articles": [
+    {
+      "article": "articles/field-guides/uae-spc-slab-flooring-installed-mass-comparison.html",
+      "asset": "assets/articles/uae-spc-slab-flooring-installed-mass-comparison.webp",
+      "sourceImage": "/Users/mac/.codex/generated_images/019fc5d2-a412-7900-a024-83ab8a045577/exec-3c73aa7e-62f5-4dd2-a620-45f25c19540c.png",
+      "generator": "OpenAI imagegen",
+      "created": "2026-11-30",
+      "usage": "Original generated editorial material illustration; not a real project or test result",
+      "status": "validated"
+    },
+    {
+      "article": "pt-br/articles/field-guides/brasil-piso-spc-solidez-luz-delta-e-comparacao.html",
+      "asset": "assets/articles/brasil-piso-spc-solidez-luz-delta-e-comparacao.webp",
+      "sourceImage": "/Users/mac/.codex/generated_images/01a22b2b-4d17-7240-ab4f-5b9ada2c5b7d/exec-a1bc17bb-d86c-4569-86b8-accefeee4216.png",
+      "generator": "OpenAI imagegen",
+      "created": "2026-11-30",
+      "usage": "Original generated editorial material illustration; not a real project or test result",
+      "status": "validated"
+    },
+    {
+      "article": "es/articles/field-guides/mexico-piso-spc-antiestatico-conductivo-kv-ohmios.html",
+      "asset": "assets/articles/mexico-piso-spc-antiestatico-conductivo-kv-ohmios.webp",
+      "sourceImage": "/Users/mac/.codex/generated_images/01a22b2b-4d17-7240-ab4f-5b9ada2c5b7d/exec-f06627b9-c685-4ab7-8317-d215eeace10c.png",
+      "generator": "OpenAI imagegen",
+      "created": "2026-11-30",
+      "usage": "Original generated editorial material illustration; not a real project or test result",
+      "status": "validated"
+    }
+  ],
+  "validation": {
+    "seo": true,
+    "localizedArchives": true,
+    "translationNormalization": true,
+    "productHierarchy": true,
+    "publishingTests": true,
+    "visualWidths": [
+      1440,
+      390
+    ],
+    "homepageChanges": false
+  }
+}
