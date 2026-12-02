@@ -5,7 +5,7 @@
   if (!form || !trigger) return;
   const language = document.documentElement.lang;
   const candidate = new URLSearchParams(location.search).get('from') || '';
-  const source = /^\/(?:es\/|pt-br\/|ar\/)?(?:articles\/[a-z0-9-]+\.html|products\/(?:[a-z0-9-]+(?:\/[a-z0-9-]+)?\.html)?)$/.test(candidate) || /^\/(?:es|pt-br|ar)\/contact\.html$/.test(candidate) ? candidate : location.pathname;
+  const source = /^\/(?:es\/|pt-br\/|ar\/)?(?:articles\/(?:field-guides\/)?[a-z0-9-]+\.html|products\/(?:[a-z0-9-]+(?:\/[a-z0-9-]+)?\.html)?|contact\.html)$/.test(candidate) ? candidate : location.pathname;
   const hidden = document.createElement('input');
   hidden.type = 'hidden'; hidden.name = 'source_page'; hidden.value = source;
   form.append(hidden);
@@ -22,6 +22,15 @@
   if (error) new MutationObserver(() => {
     if (error.classList.contains('is-active')) emit('error');
   }).observe(error, {attributes: true, attributeFilter: ['class']});
+  // Provider acceptance is NOT proof of inbox delivery or a qualified lead.
+  const success = document.getElementById('formSuccess');
+  let accepted = false;
+  if (success) new MutationObserver(() => {
+    if (!accepted && success.classList.contains('is-active')) {
+      accepted = true;
+      emit('provider_accepted');
+    }
+  }).observe(success, {attributes: true, attributeFilter: ['class']});
   if (new URLSearchParams(location.search).get('inquiry') === '1') {
     trigger.click();
     form.querySelector('input[required]')?.focus();
