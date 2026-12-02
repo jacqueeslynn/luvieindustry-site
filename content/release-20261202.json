@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-02",
+  "languageQuota": {
+    "en": 1,
+    "pt-BR": 1,
+    "es": 1
+  },
+  "articles": [
+    {
+      "article": "articles/field-guides/uae-spc-flooring-lrv-versus-gloss.html",
+      "asset": "assets/articles/uae-spc-flooring-lrv-versus-gloss.webp",
+      "sourceImage": "/Users/mac/.codex/generated_images/01a235ac-1987-7733-902d-bee1a47e5f2e/exec-13c6a9a7-db57-45fd-894b-6f5687dd96aa.png",
+      "generator": "OpenAI imagegen",
+      "created": "2026-12-02",
+      "usage": "Original generated editorial material illustration; not a real project or test result",
+      "status": "validated"
+    },
+    {
+      "article": "pt-br/articles/field-guides/brasil-spc-placas-resistencia-ruptura-flexao-unidades.html",
+      "asset": "assets/articles/brasil-spc-placas-resistencia-ruptura-flexao-unidades.webp",
+      "sourceImage": "/Users/mac/.codex/generated_images/01a235ac-1987-7733-902d-bee1a47e5f2e/exec-ba4e6de5-c4fb-4de0-b003-82a44c745d1c.png",
+      "generator": "OpenAI imagegen",
+      "created": "2026-12-02",
+      "usage": "Original generated editorial material illustration; not a real project or test result",
+      "status": "validated"
+    },
+    {
+      "article": "es/articles/field-guides/mexico-spc-resistencia-quimica-versus-limpieza.html",
+      "asset": "assets/articles/mexico-spc-resistencia-quimica-versus-limpieza.webp",
+      "sourceImage": "/Users/mac/.codex/generated_images/01a235ac-1987-7733-902d-bee1a47e5f2e/exec-16e6cc8a-66e0-498b-87c3-29bb3b771d78.png",
+      "generator": "OpenAI imagegen",
+      "created": "2026-12-02",
+      "usage": "Original generated editorial material illustration; not a real project or test result",
+      "status": "validated"
+    }
+  ],
+  "validation": {
+    "seo": true,
+    "localizedArchives": true,
+    "translationNormalization": true,
+    "productHierarchy": true,
+    "publishingTests": true,
+    "nestedMetadata": true,
+    "visualWidths": [
+      1440,
+      390
+    ],
+    "homepageChanges": false
+  }
+}
