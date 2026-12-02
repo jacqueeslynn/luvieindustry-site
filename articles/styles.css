@@ -176,6 +176,13 @@ h1 {
     background: #e2d3bf;
 }
 
+/* Phone archive cards must not inherit a 1024px HTML image height. */
+@media (max-width: 850px) {
+    .article-card img { height: auto; }
+    /* Wrapped mobile navigation must not obscure half the reading viewport. */
+    .site-header { position: relative; }
+}
+
 .article-card div {
     padding: 22px;
 }
