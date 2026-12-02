@@ -5,6 +5,8 @@
 
 Read `.impeccable.md` for the approved audience and beige/brown design direction.
 
+- Before new editorial publication, follow `content/search-intent-policy.md`: record the buyer question and nearest existing URLs, compare same-language search intent across nested guides and product pages, and prefer updating an existing intent owner over country-name-only duplicates. Similar words alone do not justify merging, deleting or redirecting pages.
+
 - Homepage spatial redesign is maintained by `scripts/redesign-home-20261111.mjs` and `assets/home-renewal.css`. Preserve its product-family section before latest guides when refreshing content. The hero uses an existing catalog illustration (`assets/extracted_from_pdf/p01_02_Im16.jpg`), not a verified customer project. User requested an image-only hero on 2026-11-11: no visible caption overlay; retain descriptive localized alt text and internal provenance, without claiming a customer project. Do not run the legacy homepage refiner without reapplying and visually checking this layout.
 
 - Product hierarchy released from `content/product-series.mjs`: `/products/` → family `.html` → nested size/collection pages. Preserve original article URLs and dates; `refreshHomepageLatest()` also calls `refreshProductGuides()` to associate new guides automatically. Do not regenerate old product pages without restoring hierarchy modules. Run `node scripts/check-product-series.mjs` after product/navigation/contact edits. Catalog dimensions are source references, not inventory or performance guarantees.
