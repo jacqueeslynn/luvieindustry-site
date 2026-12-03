@@ -1,0 +1,11 @@
+import {article as en} from './dec03-en.mjs';
+import {article as pt} from './dec03-pt.mjs';
+import {article as es} from './dec03-es.mjs';
+const base='/Users/mac/.codex/generated_images/019fc5d2-a412-7900-a024-83ab8a045577/';
+en.sourceImage=base+'exec-d1b9c743-1cb1-494b-90a7-182e8140f86b.png';
+pt.sourceImage=base+'exec-4e254ccf-9978-41d3-8b55-1b25f6ff4a7b.png';
+es.sourceImage=base+'exec-05ba6440-e378-4030-a0f3-9ba7c896a600.png';
+en.alt='Editorial illustration of a steel sphere suspended above an oak-look flooring sample on an ivory studio surface';
+pt.alt='Ilustração editorial de duas áreas iguais com réguas de larguras diferentes e linhas de encontro visíveis';
+es.alt='Ilustración editorial de muestras de piso, expediente técnico, reloj de arena y maqueta de un elemento constructivo';
+export const articles=[en,pt,es];

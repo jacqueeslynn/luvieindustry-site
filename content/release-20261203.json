@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-03",
+  "languageQuota": {
+    "en": 1,
+    "pt-BR": 1,
+    "es": 1
+  },
+  "articles": [
+    {
+      "article": "articles/field-guides/uae-spc-impact-test-drop-height-not-damage-guarantee.html",
+      "asset": "assets/articles/uae-spc-impact-test-drop-height-not-damage-guarantee.webp",
+      "sourceImage": "/Users/mac/.codex/generated_images/019fc5d2-a412-7900-a024-83ab8a045577/exec-d1b9c743-1cb1-494b-90a7-182e8140f86b.png",
+      "generator": "OpenAI imagegen",
+      "created": "2026-12-03",
+      "usage": "Original generated editorial material illustration; not a real project or test result",
+      "status": "validated"
+    },
+    {
+      "article": "pt-br/articles/field-guides/brasil-spc-formato-metros-lineares-juntas.html",
+      "asset": "assets/articles/brasil-spc-formato-metros-lineares-juntas.webp",
+      "sourceImage": "/Users/mac/.codex/generated_images/019fc5d2-a412-7900-a024-83ab8a045577/exec-4e254ccf-9978-41d3-8b55-1b25f6ff4a7b.png",
+      "generator": "OpenAI imagegen",
+      "created": "2026-12-03",
+      "usage": "Original generated editorial material illustration; not a real project or test result",
+      "status": "validated"
+    },
+    {
+      "article": "es/articles/field-guides/mexico-spc-bfl-s1-reaccion-resistencia-fuego.html",
+      "asset": "assets/articles/mexico-spc-bfl-s1-reaccion-resistencia-fuego.webp",
+      "sourceImage": "/Users/mac/.codex/generated_images/019fc5d2-a412-7900-a024-83ab8a045577/exec-05ba6440-e378-4030-a0f3-9ba7c896a600.png",
+      "generator": "OpenAI imagegen",
+      "created": "2026-12-03",
+      "usage": "Original generated editorial material illustration; not a real project or test result",
+      "status": "validated"
+    }
+  ],
+  "validation": {
+    "seo": true,
+    "localizedArchives": true,
+    "translationNormalization": true,
+    "productHierarchy": true,
+    "publishingTests": true,
+    "nestedMetadata": true,
+    "visualWidths": [
+      1440,
+      390
+    ],
+    "homepageChanges": false
+  }
+}
