@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-04",
+  "languageQuota": {
+    "en": 1,
+    "pt-BR": 1,
+    "es": 1
+  },
+  "articles": [
+    {
+      "article": "articles/field-guides/uae-spc-light-fastness-rating-not-years.html",
+      "asset": "assets/articles/uae-spc-light-fastness-rating-not-years.webp",
+      "sourceImage": "/Users/mac/.codex/generated_images/019fc5d2-a412-7900-a024-83ab8a045577/exec-b1daf96e-08f4-4fe9-9f92-d3bee486223e.png",
+      "generator": "OpenAI imagegen",
+      "created": "2026-12-04",
+      "usage": "Original generated editorial material illustration; not a real project or test result",
+      "status": "validated"
+    },
+    {
+      "article": "pt-br/articles/field-guides/brasil-spc-antiestatico-dissipativo-kv-ohms.html",
+      "asset": "assets/articles/brasil-spc-antiestatico-dissipativo-kv-ohms.webp",
+      "sourceImage": "/Users/mac/.codex/generated_images/019fc5d2-a412-7900-a024-83ab8a045577/exec-94b6f756-9a02-4c14-92c3-8e26a212884b.png",
+      "generator": "OpenAI imagegen",
+      "created": "2026-12-04",
+      "usage": "Original generated editorial material illustration; not a real project or test result",
+      "status": "validated"
+    },
+    {
+      "article": "es/articles/field-guides/mexico-pisos-garantia-residencial-comercial.html",
+      "asset": "assets/articles/mexico-pisos-garantia-residencial-comercial.webp",
+      "sourceImage": "/Users/mac/.codex/generated_images/019fc5d2-a412-7900-a024-83ab8a045577/exec-82934a9c-2c0f-473d-888b-ee25d7723700.png",
+      "generator": "OpenAI imagegen",
+      "created": "2026-12-04",
+      "usage": "Original generated editorial material illustration; not a real project or test result",
+      "status": "validated"
+    }
+  ],
+  "validation": {
+    "seo": true,
+    "localizedArchives": true,
+    "translationNormalization": true,
+    "productHierarchy": true,
+    "publishingTests": true,
+    "nestedMetadata": true,
+    "visualWidths": [
+      1440,
+      390
+    ],
+    "homepageChanges": false
+  }
+}
