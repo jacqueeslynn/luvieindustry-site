@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-05",
+  "languageQuota": {
+    "en": 1,
+    "pt-BR": 1,
+    "es": 1
+  },
+  "articles": [
+    {
+      "article": "articles/field-guides/uae-spc-underlay-compression-strength-creep.html",
+      "asset": "assets/articles/uae-spc-underlay-compression-strength-creep.webp",
+      "sourceImage": "/Users/mac/.codex/generated_images/01a239bb-7e4e-74c2-b67c-9bcd97225aa1/exec-8edbfdf8-b49c-421a-bc7b-039e4b4b7b7c.png",
+      "generator": "OpenAI imagegen",
+      "created": "2026-12-05",
+      "usage": "Original generated editorial material illustration; not a real project or test result",
+      "status": "validated"
+    },
+    {
+      "article": "pt-br/articles/field-guides/brasil-spc-massa-area-densidade-nucleo.html",
+      "asset": "assets/articles/brasil-spc-massa-area-densidade-nucleo.webp",
+      "sourceImage": "/Users/mac/.codex/generated_images/01a239bb-9e2e-71a3-a432-1b8cbe2f6907/exec-e80303af-3a50-4ed1-8df1-42e4d00d6c1d.png",
+      "generator": "OpenAI imagegen",
+      "created": "2026-12-05",
+      "usage": "Original generated editorial material illustration; not a real project or test result",
+      "status": "validated"
+    },
+    {
+      "article": "es/articles/field-guides/mexico-spc-dimensiones-escuadria-rectitud.html",
+      "asset": "assets/articles/mexico-spc-dimensiones-escuadria-rectitud.webp",
+      "sourceImage": "/Users/mac/Documents/Codex/2026-08-03/1-meta-meta-name-facebook-domain/luvie-site/content/dec05-es-geometry-source.png",
+      "generator": "OpenAI imagegen",
+      "created": "2026-12-05",
+      "usage": "Original generated editorial material illustration; not a real project or test result",
+      "status": "validated"
+    }
+  ],
+  "validation": {
+    "seo": true,
+    "localizedArchives": true,
+    "translationNormalization": true,
+    "productHierarchy": true,
+    "publishingTests": true,
+    "nestedMetadata": true,
+    "visualWidths": [
+      1440,
+      390
+    ],
+    "homepageChanges": false
+  }
+}
