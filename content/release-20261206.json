@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-06",
+  "languageQuota": {
+    "en": 1,
+    "pt-BR": 1,
+    "es": 1
+  },
+  "articles": [
+    {
+      "article": "articles/field-guides/uae-spc-locking-strength-force-joint-length.html",
+      "asset": "assets/articles/uae-spc-locking-strength-force-joint-length.webp",
+      "sourceImage": "/Users/mac/.codex/generated_images/01a239bb-7e4e-74c2-b67c-9bcd97225aa1/exec-a7c55d24-c701-41c4-ba9d-092b69003cdf.png",
+      "generator": "OpenAI imagegen",
+      "created": "2026-12-06",
+      "usage": "Original generated editorial material illustration; not a real project or test result",
+      "status": "validated"
+    },
+    {
+      "article": "pt-br/articles/field-guides/brasil-spc-resistencia-termica-condutividade.html",
+      "asset": "assets/articles/brasil-spc-resistencia-termica-condutividade.webp",
+      "sourceImage": "/Users/mac/.codex/generated_images/01a239bb-9e2e-71a3-a432-1b8cbe2f6907/exec-d9b7b3e0-d9c0-4d47-acad-1dce3e4674cd.png",
+      "generator": "OpenAI imagegen",
+      "created": "2026-12-06",
+      "usage": "Original generated editorial material illustration; not a real project or test result",
+      "status": "validated"
+    },
+    {
+      "article": "es/articles/field-guides/mexico-spc-sd-vapor-espesor-manta.html",
+      "asset": "assets/articles/mexico-spc-sd-vapor-espesor-manta.webp",
+      "sourceImage": "/Users/mac/.codex/generated_images/01a239bb-c1be-72d0-8cc5-1c073da63d92/exec-9d516af0-436b-48d0-ac06-e9ed127cc07f.png",
+      "generator": "OpenAI imagegen",
+      "created": "2026-12-06",
+      "usage": "Original generated editorial material illustration; not a real project or test result",
+      "status": "validated"
+    }
+  ],
+  "validation": {
+    "seo": true,
+    "localizedArchives": true,
+    "translationNormalization": true,
+    "productHierarchy": true,
+    "publishingTests": true,
+    "nestedMetadata": true,
+    "visualWidths": [
+      1440,
+      390
+    ],
+    "homepageChanges": false
+  }
+}
