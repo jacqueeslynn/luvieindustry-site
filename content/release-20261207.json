@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-07",
+  "languageQuota": {
+    "en": 1,
+    "pt-BR": 1,
+    "es": 1
+  },
+  "articles": [
+    {
+      "article": "articles/field-guides/uae-flooring-scratch-resistance-abrasion-cycles.html",
+      "asset": "assets/articles/uae-flooring-scratch-resistance-abrasion-cycles.webp",
+      "sourceImage": "/Users/mac/.codex/generated_images/01a239bb-7e4e-74c2-b67c-9bcd97225aa1/exec-c91fa999-5394-4981-b3e9-9d9c8244a5c8.png",
+      "generator": "OpenAI imagegen",
+      "created": "2026-12-07",
+      "usage": "Original generated editorial material illustration; not a real project or test result",
+      "status": "validated"
+    },
+    {
+      "article": "pt-br/articles/field-guides/brasil-spc-inchamento-absorcao-agua-percentual.html",
+      "asset": "assets/articles/brasil-spc-inchamento-absorcao-agua-percentual.webp",
+      "sourceImage": "/Users/mac/.codex/generated_images/01a239bb-9e2e-71a3-a432-1b8cbe2f6907/exec-1153c3f6-ce51-42c3-861d-9fe84d84f883.png",
+      "generator": "OpenAI imagegen",
+      "created": "2026-12-07",
+      "usage": "Original generated editorial material illustration; not a real project or test result",
+      "status": "validated"
+    },
+    {
+      "article": "es/articles/field-guides/mexico-pisos-variacion-v3-v4-muestra.html",
+      "asset": "assets/articles/mexico-pisos-variacion-v3-v4-muestra.webp",
+      "sourceImage": "/Users/mac/.codex/generated_images/01a239bb-c1be-72d0-8cc5-1c073da63d92/exec-1cc77f1c-4937-4a2a-985a-e806f6545acc.png",
+      "generator": "OpenAI imagegen",
+      "created": "2026-12-07",
+      "usage": "Original generated editorial material illustration; not a real project or test result",
+      "status": "validated"
+    }
+  ],
+  "validation": {
+    "seo": true,
+    "localizedArchives": true,
+    "translationNormalization": true,
+    "productHierarchy": true,
+    "publishingTests": true,
+    "nestedMetadata": true,
+    "visualWidths": [
+      1440,
+      390
+    ],
+    "homepageChanges": false
+  }
+}
