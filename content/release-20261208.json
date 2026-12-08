@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-08",
+  "languageQuota": {
+    "en": 1,
+    "pt-BR": 1,
+    "es": 1
+  },
+  "articles": [
+    {
+      "article": "articles/field-guides/uae-flooring-curling-dimensional-stability-comparison.html",
+      "asset": "assets/articles/uae-flooring-curling-dimensional-stability-comparison.webp",
+      "sourceImage": "/Users/mac/.codex/generated_images/01a239bb-7e4e-74c2-b67c-9bcd97225aa1/exec-4582a13c-7736-42ba-9a25-3092db0eed9f.png",
+      "generator": "OpenAI imagegen",
+      "created": "2026-12-08",
+      "usage": "Original generated editorial material illustration; not a real project or test result",
+      "status": "validated"
+    },
+    {
+      "article": "pt-br/articles/field-guides/brasil-pisos-manchas-classe-grupos-agentes.html",
+      "asset": "assets/articles/brasil-pisos-manchas-classe-grupos-agentes.webp",
+      "sourceImage": "/Users/mac/.codex/generated_images/01a239bb-9e2e-71a3-a432-1b8cbe2f6907/exec-d6372ed6-e6c7-4f61-8b75-391130363de7.png",
+      "generator": "OpenAI imagegen",
+      "created": "2026-12-08",
+      "usage": "Original generated editorial material illustration; not a real project or test result",
+      "status": "validated"
+    },
+    {
+      "article": "es/articles/field-guides/mexico-pisos-pelado-capas-adherencia-soporte.html",
+      "asset": "assets/articles/mexico-pisos-pelado-capas-adherencia-soporte.webp",
+      "sourceImage": "/Users/mac/.codex/generated_images/01a239bb-c1be-72d0-8cc5-1c073da63d92/exec-9fd4c542-3b2d-4987-b059-fd76b351a5b4.png",
+      "generator": "OpenAI imagegen",
+      "created": "2026-12-08",
+      "usage": "Original generated editorial material illustration; not a real project or test result",
+      "status": "validated"
+    }
+  ],
+  "validation": {
+    "seo": true,
+    "localizedArchives": true,
+    "translationNormalization": true,
+    "productHierarchy": true,
+    "publishingTests": true,
+    "nestedMetadata": true,
+    "visualWidths": [
+      1440,
+      390
+    ],
+    "homepageChanges": false
+  }
+}
