@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-09",
+  "languageQuota": {
+    "en": 1,
+    "pt-BR": 1,
+    "es": 1
+  },
+  "articles": [
+    {
+      "article": "articles/field-guides/spc-aql-sampling-plan-vs-lot-defect-percentage.html",
+      "asset": "assets/articles/spc-aql-sampling-plan-vs-lot-defect-percentage.webp",
+      "sourceImage": "/Users/mac/.codex/generated_images/01a239bb-7e4e-74c2-b67c-9bcd97225aa1/exec-db179425-dc88-41b5-bfb9-5431124e84dd.png",
+      "generator": "OpenAI imagegen",
+      "created": "2026-12-09",
+      "usage": "Original generated editorial material illustration; not a real project or test result",
+      "status": "validated"
+    },
+    {
+      "article": "pt-br/articles/field-guides/brasil-pisos-flexibilidade-mandril-raio-instalacao.html",
+      "asset": "assets/articles/brasil-pisos-flexibilidade-mandril-raio-instalacao.webp",
+      "sourceImage": "/Users/mac/.codex/generated_images/01a239bb-9e2e-71a3-a432-1b8cbe2f6907/exec-f76bdad5-a9a1-4ea8-89d3-88314a178e0c.png",
+      "generator": "OpenAI imagegen",
+      "created": "2026-12-09",
+      "usage": "Original generated editorial material illustration; not a real project or test result",
+      "status": "validated"
+    },
+    {
+      "article": "es/articles/field-guides/mexico-spc-densidad-optica-humo-toxicidad.html",
+      "asset": "assets/articles/mexico-spc-densidad-optica-humo-toxicidad.webp",
+      "sourceImage": "/Users/mac/.codex/generated_images/01a239bb-c1be-72d0-8cc5-1c073da63d92/exec-5ffaa656-4556-4030-9082-56ab002476e2.png",
+      "generator": "OpenAI imagegen",
+      "created": "2026-12-09",
+      "usage": "Original generated editorial material illustration; not a real project or test result",
+      "status": "validated"
+    }
+  ],
+  "validation": {
+    "seo": true,
+    "localizedArchives": true,
+    "translationNormalization": true,
+    "productHierarchy": true,
+    "publishingTests": true,
+    "nestedMetadata": true,
+    "visualWidths": [
+      1440,
+      390
+    ],
+    "homepageChanges": false
+  }
+}
