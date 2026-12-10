@@ -4,10 +4,17 @@ import {fileURLToPath} from 'node:url';
 import {refreshProductGuides} from './refresh-product-guides.mjs';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const meta=(html,key)=>[...html.matchAll(/<meta\b[^>]+>/g)].map(x=>x[0]).find(x=>x.includes(`property="${key}"`)||x.includes(`name="${key}"`))?.match(/content="([^"]+)"/)?.[1]??'';
+export function articleFiles(folder,prefix=''){
+ return fs.readdirSync(folder,{withFileTypes:true}).flatMap(entry=>{
+  const relative=prefix+entry.name;
+  return entry.isDirectory()?articleFiles(path.join(folder,entry.name),relative+'/'):
+   entry.isFile()&&entry.name.endsWith('.html')&&entry.name!=='index.html'?[relative]:[];
+ });
+}
 export function refreshHomepageLatest(){
  for(const locale of ['','es','pt-br','ar']){
   const folder=path.join(root,locale,'articles');
-  const archive=fs.readdirSync(folder).filter(x=>x.endsWith('.html')&&x!=='index.html').map(file=>{
+  const archive=articleFiles(folder).map(file=>{
    const html=fs.readFileSync(path.join(folder,file),'utf8');
    return {file,date:meta(html,'article:published_time'),title:html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/)?.[1]??'',image:meta(html,'og:image').replace('https://luvieindustry.com','')};
   }).filter(x=>x.date&&x.title).sort((a,b)=>b.date.localeCompare(a.date)||a.file.localeCompare(b.file));
@@ -16,7 +23,7 @@ export function refreshHomepageLatest(){
   hub=hub.replace(/(["'])(\/articles\/)?styles\.css(?:\?[^"']*)?(["'])/g,'$1$2styles.css?v=20261009-review$3');
   const pattern=/<a\b[^>]*class="article-card"[^>]*>[\s\S]*?<\/a>/g;
   const seen=new Set();
-  const cardsInHub=[...hub.matchAll(pattern)].map(([html])=>({html,date:archive.find(x=>html.match(/href="([^"]+)"/)?.[1].split('/').pop()===x.file)?.date??''})).filter(card=>{
+  const cardsInHub=[...hub.matchAll(pattern)].map(([html])=>({html,date:archive.find(x=>new URL(html.match(/href="([^"]+)"/)?.[1],`https://luvieindustry.com/${locale?locale+'/':''}articles/`).pathname===`/${locale?locale+'/':''}articles/${x.file}`)?.date??''})).filter(card=>{
    const url=new URL(card.html.match(/href="([^"]+)"/)[1],`https://luvieindustry.com/${locale?locale+'/':''}articles/`).href;
    if(seen.has(url))return false;seen.add(url);return true;
   }).sort((a,b)=>b.date.localeCompare(a.date));

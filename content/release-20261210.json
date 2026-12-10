@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-10",
+  "languageQuota": {
+    "en": 1,
+    "pt-BR": 1,
+    "es": 1
+  },
+  "articles": [
+    {
+      "article": "articles/field-guides/uae-spc-antistatic-voltage-electrical-resistance.html",
+      "asset": "assets/articles/uae-spc-antistatic-voltage-electrical-resistance.webp",
+      "sourceImage": "/Users/mac/.codex/generated_images/019fc5d2-a412-7900-a024-83ab8a045577/exec-d993e547-32ca-4ac4-b580-3e0826500a7c.png",
+      "generator": "OpenAI imagegen",
+      "created": "2026-12-10",
+      "usage": "Original generated editorial material illustration; not a real project or test result",
+      "status": "validated"
+    },
+    {
+      "article": "pt-br/articles/field-guides/brasil-spc-esquadro-retilineidade-tolerancias.html",
+      "asset": "assets/articles/brasil-spc-esquadro-retilineidade-tolerancias.webp",
+      "sourceImage": "/Users/mac/.codex/generated_images/019fc5d2-a412-7900-a024-83ab8a045577/exec-8f136c55-c10e-44fe-bbd1-5d16888c8877.png",
+      "generator": "OpenAI imagegen",
+      "created": "2026-12-10",
+      "usage": "Original generated editorial material illustration; not a real project or test result",
+      "status": "validated"
+    },
+    {
+      "article": "es/articles/field-guides/mexico-spc-25000-ciclos-silla-vida-util.html",
+      "asset": "assets/articles/mexico-spc-25000-ciclos-silla-vida-util.webp",
+      "sourceImage": "/Users/mac/.codex/generated_images/019fc5d2-a412-7900-a024-83ab8a045577/exec-45ede35e-86eb-472c-9681-ee268e98e655.png",
+      "generator": "OpenAI imagegen",
+      "created": "2026-12-10",
+      "usage": "Original generated editorial material illustration; not a real project or test result",
+      "status": "validated"
+    }
+  ],
+  "validation": {
+    "seo": true,
+    "localizedArchives": true,
+    "translationNormalization": true,
+    "productHierarchy": true,
+    "publishingTests": true,
+    "nestedMetadata": true,
+    "visualWidths": [
+      1440,
+      390
+    ],
+    "homepageChanges": "latest-card-content-only"
+  }
+}
