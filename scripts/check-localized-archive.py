@@ -146,15 +146,19 @@ for code in ('',*LOCALES):
     prefix=f'/{code}' if code else ''
     home=BeautifulSoup(local_file(prefix+'/').read_text(),'html.parser')
     recent=home.select('#latest-guides a.latest-guide')
-    dates=[]
-    for file in (ROOT/code/'articles').glob('*.html'):
+    entries=[]
+    for file in (ROOT/code/'articles').rglob('*.html'):
         article=BeautifulSoup(file.read_text(),'html.parser')
         published=article.find('meta',property='article:published_time')
-        if published:dates.append(published['content'])
-    newest=max(dates)
+        if published and article.find('h1'):
+            entries.append((published['content'],file.relative_to(ROOT/code/'articles').as_posix()))
+    entries.sort(key=lambda entry:entry[1])
+    entries.sort(key=lambda entry:entry[0],reverse=True)
+    expected=[(date,f'{prefix}/articles/{file}') for date,file in entries[:3]]
     if len(recent)!=3: errors.append(f'homepage recent guide count: {prefix or "/"}')
-    for card in recent:
-        if not card.find('time') or card.time.get('datetime')!=newest: errors.append(f'stale homepage guide: {prefix or "/"}')
+    for card,(date,url) in zip(recent,expected):
+        if not card.find('time') or card.time.get('datetime')!=date or card.get('href')!=url:
+            errors.append(f'stale homepage guide: {prefix or "/"}')
 
 regional_images = [
     "pvc-ceiling-brazil-installation.webp", "pvc-hot-climate-sample-review.webp",
