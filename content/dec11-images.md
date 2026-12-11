@@ -10,4 +10,4 @@ PT: Scientific-educational landscape cover. Two short wood-look rigid flooring s
 
 ES: Product-mockup landscape editorial cover. Two wood-look flooring samples with subtly different sheen under oblique illumination, blank-display neutral handheld glossmeter naturally on one plank. Warm ivory, beige/brown palette, realistic grain, no numbers/logos/certification or exaggerated mirror reflection. Not documentary evidence.
 
-Inspected all three generated outputs: topic subjects present, no misleading visible readings or logos. Converted to new WebP paths, no reused covers. Public captions explicitly identify editorial illustrations, not real tests or customer projects.
+Inspected all three generated outputs: topic subjects present, no misleading visible readings or logos. Converted to new WebP paths, no reused covers. Per current display instruction, no public figure captions are shown. Internal provenance, descriptive alt text and article fact boundaries remain; images are not verified tests or customer projects.
