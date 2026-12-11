@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-11",
+  "languageQuota": {
+    "en": 1,
+    "pt-BR": 1,
+    "es": 1
+  },
+  "articles": [
+    {
+      "article": "articles/field-guides/uae-spc-voc-concentration-emission-rate.html",
+      "asset": "assets/articles/uae-spc-voc-concentration-emission-rate.webp",
+      "sourceImage": "/Users/mac/.codex/generated_images/01a25f29-2248-7d22-8170-43243d3eeaf1/exec-89633564-bdc4-43bd-a5a2-5e1cdc281e7a.png",
+      "generator": "OpenAI imagegen",
+      "created": "2026-12-11",
+      "usage": "Original generated editorial material illustration; not a real project or test result",
+      "status": "validated"
+    },
+    {
+      "article": "pt-br/articles/field-guides/brasil-spc-resistencia-encaixe-kn-m-forca.html",
+      "asset": "assets/articles/brasil-spc-resistencia-encaixe-kn-m-forca.webp",
+      "sourceImage": "/Users/mac/.codex/generated_images/01a25f29-2248-7d22-8170-43243d3eeaf1/exec-2d94ee28-ccfb-4ab4-90cd-99cbf9d1e748.png",
+      "generator": "OpenAI imagegen",
+      "created": "2026-12-11",
+      "usage": "Original generated editorial material illustration; not a real project or test result",
+      "status": "validated"
+    },
+    {
+      "article": "es/articles/field-guides/mexico-spc-brillo-gu-angulos-medicion.html",
+      "asset": "assets/articles/mexico-spc-brillo-gu-angulos-medicion.webp",
+      "sourceImage": "/Users/mac/.codex/generated_images/01a25f29-2248-7d22-8170-43243d3eeaf1/exec-97a65c7e-7edc-40f8-840d-1dfe1ee2bbe2.png",
+      "generator": "OpenAI imagegen",
+      "created": "2026-12-11",
+      "usage": "Original generated editorial material illustration; not a real project or test result",
+      "status": "validated"
+    }
+  ],
+  "validation": {
+    "seo": true,
+    "localizedArchives": true,
+    "translationNormalization": true,
+    "productHierarchy": true,
+    "publishingTests": true,
+    "nestedMetadata": true,
+    "visualWidths": [
+      1440,
+      390
+    ],
+    "homepageChanges": "latest-card-content-only"
+  }
+}
