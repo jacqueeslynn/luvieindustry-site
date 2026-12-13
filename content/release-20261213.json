@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-13",
+  "languageQuota": {
+    "en": 1,
+    "pt-BR": 1,
+    "es": 1
+  },
+  "articles": [
+    {
+      "article": "articles/field-guides/uae-spc-underlay-sd-value-film-thickness.html",
+      "asset": "assets/articles/uae-spc-underlay-sd-value-film-thickness.webp",
+      "sourceImage": "/Users/mac/.codex/generated_images/01a25f29-2248-7d22-8170-43243d3eeaf1/exec-c98e415d-a9de-4fad-99c7-b6514645ab5f.png",
+      "generator": "OpenAI imagegen",
+      "created": "2026-12-13",
+      "usage": "Original generated editorial material illustration; not a real project or test result",
+      "status": "validated"
+    },
+    {
+      "article": "pt-br/articles/field-guides/brasil-spc-fluxo-radiante-kw-m2-classe-fogo.html",
+      "asset": "assets/articles/brasil-spc-fluxo-radiante-kw-m2-classe-fogo.webp",
+      "sourceImage": "/Users/mac/.codex/generated_images/01a25f29-2248-7d22-8170-43243d3eeaf1/exec-19617797-db75-41a6-a637-decc35c517ea.png",
+      "generator": "OpenAI imagegen",
+      "created": "2026-12-13",
+      "usage": "Original generated editorial material illustration; not a real project or test result",
+      "status": "validated"
+    },
+    {
+      "article": "es/articles/field-guides/mexico-spc-masa-superficie-densidad-nucleo.html",
+      "asset": "assets/articles/mexico-spc-masa-superficie-densidad-nucleo.webp",
+      "sourceImage": "/Users/mac/.codex/generated_images/01a25f29-2248-7d22-8170-43243d3eeaf1/exec-ed008798-d39e-4a64-a1f2-35acafc94ad4.png",
+      "generator": "OpenAI imagegen",
+      "created": "2026-12-13",
+      "usage": "Original generated editorial material illustration; not a real project or test result",
+      "status": "validated"
+    }
+  ],
+  "validation": {
+    "seo": true,
+    "localizedArchives": true,
+    "translationNormalization": true,
+    "productHierarchy": true,
+    "publishingTests": true,
+    "nestedMetadata": true,
+    "visualWidths": [
+      1440,
+      390
+    ],
+    "homepageChanges": "latest-card-content-only"
+  }
+}
