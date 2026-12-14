@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-14",
+  "languageQuota": {
+    "en": 1,
+    "pt-BR": 1,
+    "es": 1
+  },
+  "articles": [
+    {
+      "article": "articles/field-guides/uae-spc-joint-opening-height-difference.html",
+      "asset": "assets/articles/uae-spc-joint-opening-height-difference.webp",
+      "sourceImage": "/Users/mac/.codex/generated_images/01a25f29-2248-7d22-8170-43243d3eeaf1/exec-64c8836a-f282-4f01-9fa2-6b4a618a757d.png",
+      "generator": "OpenAI imagegen",
+      "created": "2026-12-14",
+      "usage": "Original generated editorial material illustration; not a real project or test result",
+      "status": "validated"
+    },
+    {
+      "article": "pt-br/articles/field-guides/brasil-spc-25000-ciclos-cadeira-anos-uso.html",
+      "asset": "assets/articles/brasil-spc-25000-ciclos-cadeira-anos-uso.webp",
+      "sourceImage": "/Users/mac/.codex/generated_images/01a25f29-2248-7d22-8170-43243d3eeaf1/exec-d466bef1-2699-4124-8b96-c3a43f15a0ae.png",
+      "generator": "OpenAI imagegen",
+      "created": "2026-12-14",
+      "usage": "Original generated editorial material illustration; not a real project or test result",
+      "status": "validated"
+    },
+    {
+      "article": "es/articles/field-guides/mexico-spc-union-clic-fuerza-resistencia-especifica.html",
+      "asset": "assets/articles/mexico-spc-union-clic-fuerza-resistencia-especifica.webp",
+      "sourceImage": "/Users/mac/.codex/generated_images/01a25f29-2248-7d22-8170-43243d3eeaf1/exec-69481fef-383d-4333-8067-ea1098f0547f.png",
+      "generator": "OpenAI imagegen",
+      "created": "2026-12-14",
+      "usage": "Original generated editorial material illustration; not a real project or test result",
+      "status": "validated"
+    }
+  ],
+  "validation": {
+    "seo": true,
+    "localizedArchives": true,
+    "translationNormalization": true,
+    "productHierarchy": true,
+    "publishingTests": true,
+    "nestedMetadata": true,
+    "visualWidths": [
+      1440,
+      390
+    ],
+    "homepageChanges": "latest-card-content-only"
+  }
+}
