@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-16",
+  "languageQuota": {
+    "en": 1,
+    "pt-BR": 1,
+    "es": 1
+  },
+  "articles": [
+    {
+      "article": "articles/field-guides/uae-spc-plank-flatness-length-width-percent.html",
+      "asset": "assets/articles/uae-spc-plank-flatness-length-width-percent.webp",
+      "sourceImage": "/Users/mac/.codex/generated_images/01a25f29-2248-7d22-8170-43243d3eeaf1/exec-10eb4048-41ce-43f2-84be-2cd2e50574a9.png",
+      "generator": "OpenAI imagegen",
+      "created": "2026-12-16",
+      "usage": "Original generated editorial material illustration; not a real project or test result",
+      "status": "validated"
+    },
+    {
+      "article": "pt-br/articles/field-guides/brasil-spc-delta-lw-iic-isolamento-impacto.html",
+      "asset": "assets/articles/brasil-spc-delta-lw-iic-isolamento-impacto.webp",
+      "sourceImage": "/Users/mac/.codex/generated_images/01a25f29-2248-7d22-8170-43243d3eeaf1/exec-17a0d3ef-3c40-47e5-b5e2-2d73ce678471.png",
+      "generator": "OpenAI imagegen",
+      "created": "2026-12-16",
+      "usage": "Original generated editorial material illustration; not a real project or test result",
+      "status": "validated"
+    },
+    {
+      "article": "es/articles/field-guides/mexico-spc-solidez-luz-grado-delta-e.html",
+      "asset": "assets/articles/mexico-spc-solidez-luz-grado-delta-e.webp",
+      "sourceImage": "/Users/mac/.codex/generated_images/01a25f29-2248-7d22-8170-43243d3eeaf1/exec-f4f02d54-2c21-4a41-afe9-cbd514fecccf.png",
+      "generator": "OpenAI imagegen",
+      "created": "2026-12-16",
+      "usage": "Original generated editorial material illustration; not a real project or test result",
+      "status": "validated"
+    }
+  ],
+  "validation": {
+    "seo": true,
+    "localizedArchives": true,
+    "translationNormalization": true,
+    "productHierarchy": true,
+    "publishingTests": true,
+    "nestedMetadata": true,
+    "visualWidths": [
+      1440,
+      390
+    ],
+    "homepageChanges": "latest-card-content-only"
+  }
+}
