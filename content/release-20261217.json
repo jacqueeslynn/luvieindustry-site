@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-17",
+  "languageQuota": {
+    "en": 1,
+    "pt-BR": 1,
+    "es": 1
+  },
+  "articles": [
+    {
+      "article": "articles/field-guides/uae-spc-thermal-conductivity-resistance-units.html",
+      "asset": "assets/articles/uae-spc-thermal-conductivity-resistance-units.webp",
+      "sourceImage": "/Users/mac/.codex/generated_images/01a25f29-2248-7d22-8170-43243d3eeaf1/exec-e33a56b1-0196-46e5-9f13-bc6856fe6ff4.png",
+      "generator": "OpenAI imagegen",
+      "created": "2026-12-17",
+      "usage": "Original generated editorial material illustration; not a real project or test result",
+      "status": "validated"
+    },
+    {
+      "article": "pt-br/articles/field-guides/brasil-spc-manta-cs-cc-compressao-fluencia.html",
+      "asset": "assets/articles/brasil-spc-manta-cs-cc-compressao-fluencia.webp",
+      "sourceImage": "/Users/mac/.codex/generated_images/01a25f29-2248-7d22-8170-43243d3eeaf1/exec-977cf149-f7bc-4257-b093-bcf6f5dcf4b3.png",
+      "generator": "OpenAI imagegen",
+      "created": "2026-12-17",
+      "usage": "Original generated editorial material illustration; not a real project or test result",
+      "status": "validated"
+    },
+    {
+      "article": "es/articles/field-guides/mexico-spc-manta-pc-espesor-irregularidad.html",
+      "asset": "assets/articles/mexico-spc-manta-pc-espesor-irregularidad.webp",
+      "sourceImage": "/Users/mac/.codex/generated_images/01a25f29-2248-7d22-8170-43243d3eeaf1/exec-36149e87-ceb2-4539-b93e-63b31e44c2fc.png",
+      "generator": "OpenAI imagegen",
+      "created": "2026-12-17",
+      "usage": "Original generated editorial material illustration; not a real project or test result",
+      "status": "validated"
+    }
+  ],
+  "validation": {
+    "seo": true,
+    "localizedArchives": true,
+    "translationNormalization": true,
+    "productHierarchy": true,
+    "publishingTests": true,
+    "nestedMetadata": true,
+    "visualWidths": [
+      1440,
+      390
+    ],
+    "homepageChanges": "latest-card-content-only"
+  }
+}
