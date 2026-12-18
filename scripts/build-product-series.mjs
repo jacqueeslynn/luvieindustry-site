@@ -1,4 +1,4 @@
-import { featuredWallProducts } from '../content/featured-wall-products.mjs';
+import { featuredWallProducts, featuredWallDetails } from '../content/featured-wall-products.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
@@ -23,8 +23,38 @@ const switcher=(l,route)=>`<nav class="language-links" aria-label="${labels[l].s
 const actions=(l,f,c,route)=>`<div class="series-actions"><a class="series-action" href="${esc(wa(l,c?c.name[l]:f.name[l],href(l,route)))}">WhatsApp</a><a class="series-action" href="${prefix(l)}/?inquiry=1&amp;from=${encodeURIComponent(href(l,route))}">${labels[l].quote}</a><a class="series-action" href="/assets/catalogs/${f.catalog}${c?'#page='+parseInt(c.page):''}">${labels[l].catalog}</a></div>`;
 const card=(l,f,c)=>`<a class="series-card" href="${href(l,c?`/products/${f.id}/${c.slug}.html`:`/products/${f.id}.html`)}">${!c?`<img src="/assets/catalogs/covers/${f.cover}" alt="${esc(f.name[l])}" width="320" height="200" loading="lazy">`:''}<span class="series-kicker">${c?esc(c.ref):labels[l].series}</span><h3>${c?c.name[l]:f.name[l]} ↗</h3><p>${c?c.copy[l]:labels[l].browse}</p></a>`;
 const crumbs=(l,f,c)=>`<nav class="series-crumbs" aria-label="${labels[l].series}"><a href="${prefix(l)}/">${labels[l].home}</a> / <a href="${href(l,'/products/')}">${labels[l].series}</a>${f?` / <a href="${href(l,`/products/${f.id}.html`)}">${f.name[l]}</a>`:''}${c?' / <span>'+c.name[l]+'</span>':''}</nav>`;
-function page(l,route,title,description,body,f,c){const url=base+href(l,route),trail=[['Luvie Industry',prefix(l)+'/'],[labels[l].series,href(l,'/products/')]];if(f)trail.push([f.name[l],href(l,`/products/${f.id}.html`)]);if(c)trail.push([c.name[l],href(l,route)]);return `<!DOCTYPE html><html lang="${l==='pt-br'?'pt-BR':l}"${l==='ar'?' dir="rtl"':''}><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(title)} | Luvie Industry</title><meta name="description" content="${esc(description)}"><meta name="robots" content="index, follow, max-image-preview:large"><link rel="canonical" href="${url}">${alternatives(route)}<meta property="og:type" content="website"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(description)}"><meta property="og:url" content="${url}"><meta property="og:image" content="${base}/assets/catalogs/covers/${f?.cover||'wpc-collection-2026.jpg'}"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="/assets/brand/favicon-32.png">${assets}<script type="application/ld+json">${JSON.stringify({'@context':'https://schema.org','@graph':[{'@type':'CollectionPage',name:title,url},{'@type':'BreadcrumbList',itemListElement:trail.map(([name,u],i)=>({'@type':'ListItem',position:i+1,name,item:base+u}))}]})}</script></head><body class="series-body"><div class="series-shell"><header class="series-head"><a href="${prefix(l)}/">LUVIE INDUSTRY</a><nav>${menu(l)}<a href="${prefix(l)}/articles/">${labels[l].guides}</a></nav></header>${switcher(l,route)}${crumbs(l,f,c)}<main>${body}</main><footer><p>${labels[l].contact}</p><a href="mailto:globalsales@luvieindustry.com">globalsales@luvieindustry.com</a> · <a href="https://wa.me/8619005833027" dir="ltr">+86 19005833027</a></footer></div>${direct(l,title,href(l,route))}</body></html>`;}
+function page(l,route,title,description,body,f,c,image){const url=base+href(l,route),trail=[['Luvie Industry',prefix(l)+'/'],[labels[l].series,href(l,'/products/')]];if(f)trail.push([f.name[l],href(l,`/products/${f.id}.html`)]);if(c)trail.push([c.name[l],href(l,route)]);return `<!DOCTYPE html><html lang="${l==='pt-br'?'pt-BR':l}"${l==='ar'?' dir="rtl"':''}><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(title)} | Luvie Industry</title><meta name="description" content="${esc(description)}"><meta name="robots" content="index, follow, max-image-preview:large"><link rel="canonical" href="${url}">${alternatives(route)}<meta property="og:type" content="website"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(description)}"><meta property="og:url" content="${url}"><meta property="og:image" content="${base}${image || ('/assets/catalogs/covers/'+(f?.cover||'wpc-collection-2026.jpg'))}"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="/assets/brand/favicon-32.png">${assets}<script type="application/ld+json">${JSON.stringify({'@context':'https://schema.org','@graph':[{'@type':'CollectionPage',name:title,url},{'@type':'BreadcrumbList',itemListElement:trail.map(([name,u],i)=>({'@type':'ListItem',position:i+1,name,item:base+u}))}]})}</script></head><body class="series-body"><div class="series-shell"><header class="series-head"><a href="${prefix(l)}/">LUVIE INDUSTRY</a><nav>${menu(l)}<a href="${prefix(l)}/articles/">${labels[l].guides}</a></nav></header>${switcher(l,route)}${crumbs(l,f,c)}<main>${body}</main><footer><p>${labels[l].contact}</p><a href="mailto:globalsales@luvieindustry.com">globalsales@luvieindustry.com</a> · <a href="https://wa.me/8619005833027" dir="ltr">+86 19005833027</a></footer></div>${direct(l,title,href(l,route))}</body></html>`;}
 const newRoutes=[];
+for (const l of locales) {
+  for (const detail of featuredWallDetails(l)) {
+    const {route, title, description, body, image} = detail;
+    const hub = fs.readFileSync(path.join(root,href(l,'/products/index.html')),'utf8');
+    const analytics = [...hub.matchAll(/<script\b[^>]*>[\s\S]*?<\/script>/g)]
+      .map(match => match[0]).filter(tag => !tag.includes('application/ld+json') &&
+        /G-VCLMP6Q5KJ|1331142262420820/.test(tag)).join('');
+    put(href(l,route),page(l,route,title,description,body,null,null,image).replace('</head>',analytics+'<link rel="stylesheet" href="/assets/inquiry-path.css"></head>'));
+    newRoutes.push(href(l,route));
+  }
+}
+if (process.argv.includes('--featured-wall-only')) {
+  for (const l of locales) {
+    const file=path.join(root,href(l,'/products/index.html'));
+    const html=fs.readFileSync(file,'utf8');
+    const block=/<!-- featured-wall-products:start -->[\s\S]*?<!-- featured-wall-products:end -->/;
+    if (!block.test(html)) throw Error('Missing featured wall products on '+file);
+    fs.writeFileSync(file,html.replace(block,featuredWallProducts(l)));
+  }
+  const file=path.join(root,'sitemap.xml');
+  let xml=fs.readFileSync(file,'utf8');
+  for (const route of newRoutes) {
+    if (!xml.includes('<loc>'+base+route+'</loc>')) {
+      xml=xml.replace('</urlset>', '<url><loc>'+base+route+'</loc></url>\n</urlset>');
+    }
+  }
+  fs.writeFileSync(file,xml);
+  process.exit(0);
+}
+
 for(const l of locales){const ui=labels[l];
  const hub='/products/';put(href(l,hub)+'index.html',page(l,hub,ui.series,ui.lead,`<section class="series-hero"><div><span class="series-kicker">LUVIE / ${ui.series}</span><h1>${ui.intro}</h1><p>${ui.lead}</p></div><figure><img src="/assets/quote-product-images/image6.jpeg" width="500" height="340" alt="WPC"><figcaption>${ui.selection}</figcaption></figure></section><div class="series-grid">${families.map(f=>card(l,f)).join('')}</div>${featuredWallProducts(l)}<!-- product-guides:start --><!-- product-guides:end -->`));newRoutes.push(href(l,hub));
  for(const f of families){const route=`/products/${f.id}.html`,file=path.join(root,href(l,route));const block=`<!-- product-series:start --><section class="series-section series-family-block"><h2>${ui.selection}</h2><div class="series-grid">${f.children.map(c=>card(l,f,c)).join('')}</div></section><!-- product-series:end -->`;
@@ -57,7 +87,7 @@ for(const l of locales){
  const links=`<!-- product-series-nav:start --><nav class="series-product-nav"><a href="${href(l,'/products/')}">${labels[l].series}</a> · ${families.map(f=>`<a href="${href(l,`/products/${f.id}.html`)}">${f.name[l]}</a>`).join(' · ')}</nav><!-- product-series-nav:end -->`;
  if(a.includes('<!-- product-series-nav:start -->'))a=a.replace(/<!-- product-series-nav:start -->[\s\S]*?<!-- product-series-nav:end -->/,links);else a=a.replace('</header>',links+'</header>');
  if(!a.includes('/assets/product-series.css'))a=a.replace('</head>',assets+'</head>');fs.writeFileSync(archive,a);
- for(const route of newRoutes.filter(r=>l==='en'?!/^\/(es|pt-br|ar)\//.test(r):r.startsWith('/'+l+'/'))){const file=path.join(root,route.endsWith('/')?route+'index.html':route);let h=fs.readFileSync(file,'utf8');if(!h.includes('G-VCLMP6Q5KJ'))h=h.replace('</head>',analytics+'</head>');
+ for(const route of newRoutes.filter(r=>l==='en'?!/^\/(es|pt-br|ar)\//.test(r):r.startsWith('/'+l+'/'))){const file=path.join(root,route.endsWith('/')?route+'index.html':route);let h=fs.readFileSync(file,'utf8');if(!h.includes('G-VCLMP6Q5KJ'))h=h.replace('</head>',analytics+'<link rel="stylesheet" href="/assets/inquiry-path.css"></head>');
  const from=route.endsWith('/')?route+'index.html':route;
  const inquiry=`<!-- online-inquiry:start --><section class="online-inquiry"><h2>${labels[l].contact}</h2><a href="${prefix(l)}/?inquiry=1&amp;from=${encodeURIComponent(from)}">${labels[l].quote}</a></section><!-- online-inquiry:end -->`;
  if(!h.includes('<!-- online-inquiry:start -->'))h=h.replace('</main>',inquiry+'</main>');
