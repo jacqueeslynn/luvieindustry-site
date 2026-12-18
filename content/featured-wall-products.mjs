@@ -73,23 +73,29 @@ const productNotes = {
   ]
 };
 const products = [
-  ['pu-aluminum-exterior-panels','pu-aluminum-core','pu-aluminum-face'],
-  ['self-adhesive-cushioned-pvc','cushioned-pvc-face','cushioned-pvc-fit']
+  ['pu-aluminum-exterior-panels','pu-aluminum-illustration'],
+  ['self-adhesive-cushioned-pvc','cushioned-pvc-illustration']
 ];
 export function featuredWallDetails(locale) {
   const [, aluminum, aluminumDescription, cushioned, cushionedDescription, action] = copy[locale];
-  const [sampleHeading, checkHeading, inquiryHeading] = sectionTitles[locale];
+  const [, checkHeading, inquiryHeading] = sectionTitles[locale];
   const prefix = locale === 'en' ? '' : '/' + locale;
-  return products.map(([id, hero, secondary], index) => {
+  return products.map(([id, hero], index) => {
     const [title, description] = index === 0 ? [aluminum, aluminumDescription] : [cushioned, cushionedDescription];
-    const [heroCaption, secondaryCaption, checks, inquiry] = productNotes[locale][index];
+    const [, , checks, inquiry] = productNotes[locale][index];
     const route = '/products/' + id + '.html';
     const photo = name => '/assets/product-samples/' + name + '.webp';
-    const figure = (name, caption, lazy = false) => `<figure><img style="max-height:420px;object-fit:contain" src="${photo(name)}" alt="${caption}" width="640" height="1138"${lazy ? ' loading="lazy"' : ''}><figcaption>${caption}</figcaption></figure>`;
+    const illustrationLabel = {
+      en:'Product illustration',
+      es:'Ilustración del producto',
+      'pt-br':'Ilustração do produto',
+      ar:'رسم توضيحي للمنتج'
+    }[locale];
+    const figure = `<figure><img src="${photo(hero)}" alt="${title}" width="960" height="640"><figcaption>${illustrationLabel}</figcaption></figure>`;
     const quote = `${prefix}/?inquiry=1&amp;from=${encodeURIComponent(prefix + route)}`;
     const button = `<a class="series-action" href="${quote}">${action}</a>`;
-    const body = `<section class="series-hero"><div><h1>${title}</h1><p>${description}</p><div class="series-actions">${button}</div></div>${figure(hero, heroCaption)}</section>
-<section class="series-hero"><div><h2>${sampleHeading}</h2><h3>${checkHeading}</h3><p>${checks}</p></div>${figure(secondary, secondaryCaption, true)}</section>
+    const body = `<section class="series-hero"><div><h1>${title}</h1><p>${description}</p><div class="series-actions">${button}</div></div>${figure}</section>
+<section class="series-note"><h2>${checkHeading}</h2><p>${checks}</p></section>
 <!-- online-inquiry:start --><section class="online-inquiry"><h2>${inquiryHeading}</h2><p>${inquiry}</p><a href="${quote}">${action}</a></section><!-- online-inquiry:end -->`;
     return {route, title, description, body, image: photo(hero)};
   });
