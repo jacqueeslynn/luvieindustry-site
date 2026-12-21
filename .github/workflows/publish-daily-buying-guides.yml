@@ -1,0 +1,56 @@
+name: Publish two reviewed daily buyer guides
+
+on:
+  schedule:
+    - cron: '30 0 * * *'
+  workflow_dispatch:
+    inputs:
+      preview_queue:
+        description: "Queue to validate in preview mode"
+        required: true
+        type: string
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: daily-seo-publisher
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check reviewed queue
+        if: github.event_name == 'workflow_dispatch'
+        env:
+          PREVIEW_QUEUE: ${{ inputs.preview_queue }}
+        run: node scripts/publish-daily-buying-guides.mjs --dry-run "$PREVIEW_QUEUE"
+      - name: Publish today's batch
+        if: github.event_name == 'schedule'
+        run: node scripts/publish-daily-buying-guides.mjs
+      - name: Validate and deploy any new articles
+        if: github.event_name == 'schedule'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if test -z "$(git status --porcelain)"; then exit 0; fi
+          python -m pip install beautifulsoup4==4.13.4
+          node scripts/audit-site-seo.mjs
+          node scripts/check-product-series.mjs
+          node scripts/check-inquiry-path.mjs
+          python scripts/check-localized-archive.py
+          python scripts/test-translation-normalization.py
+          git config user.name 'Luvie Content Bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add -- index.html articles/ es/ pt-br/ ar/ sitemap.xml
+          git commit -m "Publish two reviewed buyer guides"
+          git push origin HEAD:main
+          gh workflow run deploy-pages.yml --ref main

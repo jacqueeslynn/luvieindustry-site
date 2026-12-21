@@ -1,6 +1,9 @@
 import fs from 'node:fs';
-const guides = JSON.parse(fs.readFileSync('content/dec21-buying-guides.json','utf8'));
-const origin='https://luvieindustry.com', date='2026-12-21';
+const input=process.argv[2] || 'content/dec21-buying-guides.json';
+const date=process.argv[3] || '2026-12-21';
+if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) throw new Error('Expected a publication date in YYYY-MM-DD format.');
+const guides=JSON.parse(fs.readFileSync(input,'utf8'));
+const origin='https://luvieindustry.com';
 const escape = text => text.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;');
 let sitemap=fs.readFileSync('sitemap.xml','utf8');
 for(const g of guides){
@@ -25,7 +28,11 @@ ${g.sections.map(([h,p])=>`<section class="data-comparison"><h2>${escape(h)}</h2
    if(!before.includes(marker))throw new Error(file+' '+marker);
    fs.writeFileSync(file,before.replace(marker,value+marker));
  };
- add(archive.slice(1)+'index.html','<!-- dec17-cards:start -->',`<!-- dec21-cards:start --><a class="article-card" href="${route}"><img src="${image}" alt="${alt}" loading="lazy"><div><span>${date}</span><h2>${title}</h2><p>${desc}</p></div></a><!-- dec21-cards:end -->\n`);
+ const archiveFile=archive.slice(1)+'index.html';
+ const archiveHtml=fs.readFileSync(archiveFile,'utf8');
+ const archiveMarker=archiveHtml.match(/<!-- dec\d+-cards:start -->/)?.[0];
+ if(!archiveMarker) throw new Error('Missing recent article block in '+archiveFile);
+ add(archiveFile,archiveMarker,`<!-- dec21-cards:start --><a class="article-card" href="${route}"><img src="${image}" alt="${alt}" loading="lazy"><div><span>${date}</span><h2>${title}</h2><p>${desc}</p></div></a><!-- dec21-cards:end -->\n`);
  const home=g.prefix+'index.html', homeContent=fs.readFileSync(home,'utf8');
  const grid='<div class="latest-guides-grid">';
  if(!homeContent.includes(grid))throw new Error(home);
