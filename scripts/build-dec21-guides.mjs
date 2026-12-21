@@ -6,7 +6,7 @@ const guides=JSON.parse(fs.readFileSync(input,'utf8'));
 const origin='https://luvieindustry.com';
 const escape = text => text.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;');
 let sitemap=fs.readFileSync('sitemap.xml','utf8');
-for(const g of guides){
+for(const g of [...guides].sort((a,b)=>b.slug.localeCompare(a.slug,'en'))){
  const route='/'+g.prefix+'articles/field-guides/'+g.slug+'.html';
  const archive='/'+g.prefix+'articles/';
  const product='/'+g.prefix+'products/'+g.product+'.html';
