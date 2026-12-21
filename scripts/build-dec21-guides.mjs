@@ -30,7 +30,9 @@ ${g.sections.map(([h,p])=>`<section class="data-comparison"><h2>${escape(h)}</h2
  const grid='<div class="latest-guides-grid">';
  if(!homeContent.includes(grid))throw new Error(home);
  if(!homeContent.includes('href="'+route+'"')){
-   fs.writeFileSync(home,homeContent.replace(grid,grid+`<a class="latest-guide" href="${route}"><img alt="" height="92" loading="lazy" src="${image}" width="82"><div><time datetime="${date}">${date}</time><h3>${title}</h3></div></a>`));
+   const updated=homeContent.replace(grid,grid+`<a class="latest-guide" href="${route}"><img alt="" height="92" loading="lazy" src="${image}" width="82"><div><time datetime="${date}">${date}</time><h3>${title}</h3></div></a>`);
+   let cardCount=0;
+   fs.writeFileSync(home,updated.replace(/<a class="latest-guide"[^>]*>[\s\S]*?<\/a>/g,card=>++cardCount<=3?card:''));
  }
  if(!sitemap.includes('<loc>'+url+'</loc>'))sitemap=sitemap.replace('</urlset>',`<url><loc>${url}</loc><lastmod>${date}</lastmod></url>\n</urlset>`);
 }
