@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-24",
+  "languageQuota": {
+    "en": 1,
+    "pt-BR": 1,
+    "es": 1
+  },
+  "articles": [
+    {
+      "article": "articles/field-guides/uae-spc-herringbone-left-right-plank-count.html",
+      "asset": "assets/articles/uae-spc-herringbone-left-right-plank-count.webp",
+      "sourceImage": "/Users/mac/.codex/generated_images/019fc5d2-a412-7900-a024-83ab8a045577/exec-cf64d16e-5ed8-4ff4-9b0a-46d62d3cdf75.png",
+      "generator": "OpenAI imagegen",
+      "created": "2026-12-24",
+      "usage": "Original generated editorial material illustration; not a real project or test result",
+      "status": "validated"
+    },
+    {
+      "article": "pt-br/articles/field-guides/brasil-spc-sobre-ceramica-rejunte-largura-profundidade.html",
+      "asset": "assets/articles/brasil-spc-sobre-ceramica-rejunte-largura-profundidade.webp",
+      "sourceImage": "/Users/mac/.codex/generated_images/019fc5d2-a412-7900-a024-83ab8a045577/exec-69357ec3-7408-4254-8218-eb0ca14449a2.png",
+      "generator": "OpenAI imagegen",
+      "created": "2026-12-24",
+      "usage": "Original generated editorial material illustration; not a real project or test result",
+      "status": "validated"
+    },
+    {
+      "article": "es/articles/field-guides/mexico-spc-capa-desgaste-mil-a-mm.html",
+      "asset": "assets/articles/mexico-spc-capa-desgaste-mil-a-mm.webp",
+      "sourceImage": "/Users/mac/.codex/generated_images/019fc5d2-a412-7900-a024-83ab8a045577/exec-700bc806-46ce-413e-81ed-f34f12103e64.png",
+      "generator": "OpenAI imagegen",
+      "created": "2026-12-24",
+      "usage": "Original generated editorial material illustration; not a real project or test result",
+      "status": "validated"
+    }
+  ]
+}
