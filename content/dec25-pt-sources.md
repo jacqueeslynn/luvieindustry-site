@@ -1,0 +1,10 @@
+# Dec25 PT — SPC skirting: cut list vs total linear metres
+
+Slug brasil-piso-spc-rodape-quantas-barras-lista-de-cortes. Language pt-BR; Brazil SPC project buyers and distributors. Query quantas barras de rodapé comprar para piso SPC lista de cortes. Question: why can a linear-metre estimate leave a continuous wall run short, and how does permission for one splice change the order? Conversion: attach the cut list and permitted splice locations to an SPC inquiry; distinguish installed length, billable bars and reserve.
+
+Recursive pt-br/articles + pt-br/products scan for rodap, skirting, barra de acabamento and plano de corte, including field guides and collections. /pt-br/products/spc-flooring.html owns “Piso SPC” selection and mentions matching skirting; /pt-br/products/spc-flooring/wear-layer-03mm.html and /pt-br/products/spc-flooring/wear-layer-05mm.html cover wear layers. /pt-br/articles/field-guides/brasil-spc-formato-metros-lineares-juntas.html estimates plank joint lengths, /pt-br/articles/iraq-spc-flooring-fixed-cabinets-island-layout.html deals with fixed furniture boundaries, /pt-br/articles/uzbekistan-pvc-wall-panels-mixed-length-cutting-map.html covers mixed PVC panel lengths. No matching skirting bar count under a no-splice constraint found. No Search Console claim.
+
+Primary research Dec25:
+- https://www.industriasantaluzia.com.br/produtos/detalhes/rodape/rodape-de-poliestireno-lev72-branco-com-70mm-de-altura/ retrieved directly and verified against Brazilian manufacturer page title, description and Comprimento field. Local terms rodapé, barras, metros lineares. White LEV72 height 70 mm, length 2400 mm. Length example only; no Luvie SKU, supply or fit claim.
+
+Original hypothetical cut plans, before kerf and end trimming: 4 × 1.40 + 0.50 + 0.40 = 6.50 m; four unspliced bars leave 3.10 m gross. Conditional spliced plan: 2.10 + 2.10 + 2.30 m; installer to check feasibility. No manufacturer cutting rule or actual project implied. Five sections, scroll table, empty sourceImage/no figcaption. Proposed illustration: white skirting lengths beside walnut-look SPC flooring.

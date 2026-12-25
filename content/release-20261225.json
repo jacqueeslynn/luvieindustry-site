@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-25",
+  "languageQuota": {
+    "en": 1,
+    "pt-BR": 1,
+    "es": 1
+  },
+  "articles": [
+    {
+      "article": "articles/field-guides/uae-spc-flooring-plank-width-first-last-row.html",
+      "asset": "assets/articles/uae-spc-flooring-plank-width-first-last-row.webp",
+      "sourceImage": "/Users/mac/.codex/generated_images/019fc5d2-a412-7900-a024-83ab8a045577/exec-5ec0aa3a-9ee0-42f6-ae8a-93ef1a80f5f6.png",
+      "generator": "OpenAI imagegen",
+      "created": "2026-12-25",
+      "usage": "Original generated editorial material illustration; not a real project or test result",
+      "status": "validated"
+    },
+    {
+      "article": "pt-br/articles/field-guides/brasil-piso-spc-rodape-quantas-barras-lista-de-cortes.html",
+      "asset": "assets/articles/brasil-piso-spc-rodape-quantas-barras-lista-de-cortes.webp",
+      "sourceImage": "/Users/mac/.codex/generated_images/019fc5d2-a412-7900-a024-83ab8a045577/exec-47a49bb3-7824-4aab-a77b-5b15d50c4424.png",
+      "generator": "OpenAI imagegen",
+      "created": "2026-12-25",
+      "usage": "Original generated editorial material illustration; not a real project or test result",
+      "status": "validated"
+    },
+    {
+      "article": "es/articles/field-guides/mexico-piso-spc-desfase-juntas-recortes.html",
+      "asset": "assets/articles/mexico-piso-spc-desfase-juntas-recortes.webp",
+      "sourceImage": "/Users/mac/.codex/generated_images/019fc5d2-a412-7900-a024-83ab8a045577/exec-700c5f0c-41c2-4da8-b58c-c76cbd3c46a5.png",
+      "generator": "OpenAI imagegen",
+      "created": "2026-12-25",
+      "usage": "Original generated editorial material illustration; not a real project or test result",
+      "status": "validated"
+    }
+  ]
+}
