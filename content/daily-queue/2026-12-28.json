@@ -1,0 +1,60 @@
+[
+ {
+  "art": "PVC ceiling panels being fixed to level support battens running across the panel direction, perimeter trim visible",
+  "citation": "Victorian Plumbing · PVC ceiling panel fitting instructions",
+  "cta": "Send your ceiling plan for a support check",
+  "desc": "Decide the panel run direction and support batten layout before ordering, so panel lengths, fixings and perimeter trims are priced from the same ceiling plan.",
+  "intro": "A PVC ceiling is only as flat as the support under it. The panel direction decides where the battens run, how long each panel needs to be and where the perimeter trim can be fixed, so those choices belong in the order brief, not on the ladder.",
+  "label": "PVC Ceiling Panels",
+  "lang": "en",
+  "prefix": "",
+  "product": "pvc-ceiling-panels",
+  "resources": "Buying guides",
+  "sections": [
+   [
+    "Fix the panel direction first",
+    "Choose which way the panels run across the room before asking for lengths. Battens run across the panel direction, so turning the layout ninety degrees changes the batten count, the cut length of every panel and which walls carry the perimeter trim. Mark the direction on the ceiling plan you send for quotation."
+   ],
+   [
+    "Ask for the support spacing in writing",
+    "Support spacing is a property of the exact panel profile, not of PVC ceilings in general. Ask the supplier for the maximum batten centres for the model you are ordering, whether timber or galvanised steel battens are expected, and how the battens should be levelled and packed on an uneven slab or joist line."
+   ],
+   [
+    "Price battens, fixings and trims with the panels",
+    "List batten lengths, fixings and perimeter profiles from the same marked plan, including extra support where lights or other fittings need an anchored fixing point. Confirm the expansion allowance left at panel ends inside the perimeter trim so the finished ceiling can move without bowing."
+   ]
+  ],
+  "slug": "pvc-ceiling-panel-support-batten-layout-order",
+  "source": "https://images.victorianplumbing.co.uk/products/monza-matt-white-pvc-ceiling-panel-2700-x-250mm-4-pack/instructions/vp_2700x250mm_ceiling_panel-v1.11.25.pdf",
+  "title": "PVC Ceiling Panels: plan the support batten layout before ordering panel lengths"
+ },
+ {
+  "art": "Two connected WPC wall panel samples held side by side under neutral light beside a labelled approval sample",
+  "citation": "Senlai WPC · How a WPC factory keeps colour consistent between batches",
+  "cta": "Send your colour reference for a sample check",
+  "desc": "Approve a labelled physical sample and agree how repeat batches will be matched to it, so a second container does not arrive in a visibly different shade.",
+  "intro": "WPC colour comes from wood fibre, pigment and extrusion conditions working together, so a colour name alone cannot hold two production runs together. Buyers who plan repeat orders need a physical reference and a batch record, agreed before the first bulk run.",
+  "label": "WPC wall panels: choose the right system for the setting",
+  "lang": "en",
+  "prefix": "",
+  "product": "wpc-wall-panels",
+  "resources": "Buying guides",
+  "sections": [
+   [
+    "Approve a physical sample, not a photo",
+    "Judge colour, surface texture and gloss on a real sample of the exact profile, ideally two connected pieces so the joint and pattern rhythm are visible. Photos shift with camera and screen, so keep the approved piece itself as the reference and photograph it only as a record."
+   ],
+   [
+    "Label the reference like a production document",
+    "Ask for the approved sample to be labelled with the product code, colour name or code, surface pattern, approval date and order reference, with a matching piece retained by the supplier. An unlabelled sample on a shelf cannot settle a dispute about which shade was agreed."
+   ],
+   [
+    "Agree the repeat-order check before you need it",
+    "Confirm how a later batch will be compared with the retained sample, what visible difference is acceptable, and whether panels for one visible wall area can be kept within a single production batch. Put the batch or lot code on the packing list so any shade question can be traced to a run."
+   ]
+  ],
+  "slug": "wpc-wall-panel-batch-colour-sample-approval",
+  "source": "https://senlaiwpc.com/how-does-a-wpc-factory-keep-color-consistent-between-batch/",
+  "title": "WPC wall panels: choose the right system for the setting — approve a labelled sample to hold batch colour"
+ }
+]
