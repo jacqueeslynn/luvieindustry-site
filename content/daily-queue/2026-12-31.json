@@ -1,0 +1,60 @@
+[
+ {
+  "art": "PU stone panel sample being pressed onto a prepared wall section with adhesive beads on its back and a straightedge checking flatness",
+  "citation": "The Panel Hub · How to install faux stone wall panels",
+  "cta": "Send your wall substrate for a fixing check",
+  "desc": "Check substrate flatness, soundness and adhesive compatibility with a test patch before ordering, so panels bond to the wall that exists, not the one in the brochure.",
+  "intro": "A PU stone panel is light, but its bond is only as good as the surface behind it. Loose paint, dust, damp or a wavy substrate will telegraph through the relief or let go later, so the substrate check and adhesive choice belong in the order brief.",
+  "label": "PU stone panels for importers and project buyers",
+  "lang": "en",
+  "prefix": "",
+  "product": "pu-stone-panels",
+  "resources": "Buying guides",
+  "sections": [
+   [
+    "Report the substrate honestly",
+    "Tell the supplier what the wall actually is — plaster, drywall, cement board, masonry or existing tile — and check it with a straightedge for high and low spots. Ask what flatness tolerance the exact panel needs and whether a skim coat or backing board is expected before panels go up."
+   ],
+   [
+    "Run an adhesive test patch first",
+    "Confirm the recommended adhesive type for that substrate, its bead pattern and cure time, then bond an offcut or sample piece and check it after full cure. A small test exposes dusty, chalky or paint-weak surfaces while the fix is still cheap."
+   ],
+   [
+    "Plan temporary support while it cures",
+    "Ask whether mechanical fixings are needed to hold panels during cure, where they can go without damaging the relief, and how they are finished afterwards. Include adhesive quantity, fixings and touch-up material in the same order so the wall is not left half-supported."
+   ]
+  ],
+  "slug": "pu-stone-panel-substrate-adhesive-test-patch",
+  "source": "https://shop.thepanelhub.com/how-to-install-faux-stone-wall-panels-step-by-step-diy-guide/",
+  "title": "PU stone panels for importers and project buyers: test the substrate and adhesive before the full order"
+ },
+ {
+  "art": "Cushioned self-adhesive PVC panel sample being peel-tested on a clean smooth wall beside stacked panels acclimatising flat in the room",
+  "citation": "Belroc · PVCu modular wall cladding installation guidelines",
+  "cta": "Send your wall finish for an adhesion check",
+  "desc": "Acclimatise panels in the room and test adhesion on the actual wall finish before ordering, so peel-and-stick backing meets a surface it can hold.",
+  "intro": "Peel-and-stick backing removes the adhesive decision, which makes surface condition and room temperature the whole fixing system. Panels applied cold onto dusty or weak paint can lift at the edges weeks later, long after the installer has left.",
+  "label": "Self-adhesive cushioned PVC wall panels",
+  "lang": "en",
+  "prefix": "",
+  "product": "self-adhesive-cushioned-pvc",
+  "resources": "Buying guides",
+  "sections": [
+   [
+    "Acclimatise panels in the installation room",
+    "Ask the supplier how long panels should sit unpacked in the room before fitting and what temperature and humidity range the backing is rated for. Panels brought straight from a cold container onto a warm wall are being asked to bond while still changing size."
+   ],
+   [
+    "Test on the real wall finish",
+    "Stick a sample piece on the actual painted, tiled or plastered surface, leave it for the period the supplier specifies, then check edge lift and how cleanly it holds. Loose paint, grease, dust and heavy texture are adhesion failures waiting to happen, whatever the backing quality."
+   ],
+   [
+    "Agree preparation and edge finishing",
+    "Confirm how the wall should be cleaned or primed, whether textured or porous surfaces need a different approach, and how exposed edges and seams are finished. Put preparation materials and any edge trims on the order so the first wall is not a trial run."
+   ]
+  ],
+  "slug": "self-adhesive-cushioned-pvc-acclimatisation-adhesion-test",
+  "source": "https://belroc.com/wp-content/uploads/2024/09/PVCu-Sheeting-Installation-Instructions-09-2024-1.pdf",
+  "title": "Self-adhesive cushioned PVC wall panels: acclimatise panels and test adhesion on the real wall first"
+ }
+]

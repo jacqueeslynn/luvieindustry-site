@@ -1,0 +1,60 @@
+[
+ {
+  "art": "PVC wall panels meeting in a shower internal corner with corner trim, base sealing trim and a silicone bead being applied",
+  "citation": "CladdingPlus · How to fit PVC shower panels",
+  "cta": "Send your shower layout for a trim check",
+  "desc": "Count internal corners, base sealing trims and end caps on the shower layout so the waterproofing details are ordered with the panels, not improvised on site.",
+  "intro": "In a shower, the panel face is rarely the weak point. Water finds the internal corner, the junction with the tray and any exposed panel end, so those details need named trims and sealant in the order, matched to the exact panel profile being supplied.",
+  "label": "PVC wall panels for importers and project buyers",
+  "lang": "en",
+  "prefix": "",
+  "product": "pvc-wall-panels",
+  "resources": "Buying guides",
+  "sections": [
+   [
+    "Mark every wet junction on the layout",
+    "Draw the shower walls and mark each internal corner, the full tray or bath junction, pipe penetrations and every place a panel run ends in open wall. Each mark is a different accessory, so count them by type and length instead of adding a flat allowance to the panel quantity."
+   ],
+   [
+    "Match trim depth to the panel profile",
+    "Ask the supplier which internal corner trim, base sealing profile and end cap are made for the exact panel thickness and joint geometry being ordered, and confirm the trim length against the finished wall height. A trim borrowed from another profile can leave a channel that sealant alone has to bridge."
+   ],
+   [
+    "Specify the sealant as part of the system",
+    "Confirm a sanitary, anti-mould silicone compatible with the panel face, where beads go inside corner and base trims before panels are seated, and how pipe penetrations are sealed. Put trims and sealant on the same packing list as the panels so the first shower is not fitted with whatever tube is on site."
+   ]
+  ],
+  "slug": "pvc-wall-panel-shower-corner-sealing-trim-order",
+  "source": "https://claddingplus.co.uk/how-to-fit-pvc-shower-panels/",
+  "title": "PVC wall panels for importers and project buyers: plan shower corner and base sealing trims before ordering"
+ },
+ {
+  "art": "Polycarbonate sheet on a support frame with an oversized fixing hole, EPDM washer and a visible expansion gap at the sheet end",
+  "citation": "JTPC Sheet · Polycarbonate thermal expansion gap allowance guide",
+  "cta": "Send your sheet schedule for a movement check",
+  "desc": "Calculate thermal movement from sheet length and temperature swing, then specify end gaps and oversized fixing holes before the sheets are cut and drilled.",
+  "intro": "Polycarbonate moves measurably with temperature, and a long sheet fixed tightly at both ends has nowhere to go. The movement allowance belongs in the sheet schedule and drilling pattern, agreed with the supplier before production, not discovered as buckling on the first hot day.",
+  "label": "Polycarbonate sheets & systems",
+  "lang": "en",
+  "prefix": "",
+  "product": "polycarbonate",
+  "resources": "Buying guides",
+  "sections": [
+   [
+    "Size the gap from length and temperature swing",
+    "Ask the supplier for the expansion coefficient of the exact sheet and calculate movement from the longest cut length and the site temperature range, including how hot a dark or tinted sheet surface can get in sun. State the resulting end and side gaps on the order drawing rather than leaving them to the installer."
+   ],
+   [
+    "Drill fixing holes oversized, on purpose",
+    "Confirm the hole diameter relative to the screw shank, the washer type and diameter that still covers the hole at full movement, and which fixing points are fixed versus sliding on long runs. Exact-size holes pin the sheet and concentrate stress around every fastener."
+   ],
+   [
+    "Agree tightening and profile engagement",
+    "Specify that fasteners are snug rather than crushed down, how much sheet edge stays engaged inside glazing profiles at maximum contraction, and whether slotted connections are needed for the longest sheets. Send the sheet schedule with these details so both sides price the same system."
+   ]
+  ],
+  "slug": "polycarbonate-sheet-thermal-expansion-fixing-hole-clearance",
+  "source": "https://jtpcsheet.com/polycarbonate-sheet-thermal-expansion-gap-allowance/",
+  "title": "Polycarbonate sheets & systems: size thermal expansion gaps and oversized fixing holes before cutting"
+ }
+]
