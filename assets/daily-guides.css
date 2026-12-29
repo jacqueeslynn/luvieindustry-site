@@ -4,3 +4,4 @@
 .cta a{justify-content:center}
 :where(.site-header a,.languages a,.breadcrumbs a,.related a,.authority-evidence a,article section a,.cta a,.footer a):focus-visible{outline:3px solid #8a5a3b;outline-offset:3px}
 @media(max-width:650px){.site-header .nav a{display:inline-flex;align-items:center;min-height:44px}}
+.direct-wa{position:fixed;inset-inline-end:16px;bottom:max(16px,env(safe-area-inset-bottom));z-index:1001;background:#216749;color:#fff!important;text-decoration:none!important;min-height:52px;padding:12px 20px;display:flex;align-items:center;border-radius:28px;box-shadow:0 5px 18px rgba(44,37,29,.25);font:700 15px/1.2 sans-serif}.luvie-cta{margin:40px auto;padding:24px;background:#fffaf4;border:1px solid #dcc9b7;border-radius:14px;color:#392a21;box-sizing:border-box;max-width:800px}
