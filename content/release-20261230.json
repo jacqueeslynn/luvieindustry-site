@@ -3,7 +3,7 @@
   "articles": [
     {
       "language": "pt-BR",
-      "status": "validated",
+      "status": "live-verified",
       "article": "pt-br/articles/field-guides/brasil-piso-spc-altura-nicho-lava-loucas.html",
       "asset": "assets/articles/dec30-pt.webp",
       "sourceAsset": "assets/articles/brasil-piso-spc-altura-nicho-lava-loucas.svg",
@@ -11,7 +11,7 @@
     },
     {
       "language": "es",
-      "status": "validated",
+      "status": "live-verified",
       "article": "es/articles/field-guides/mexico-spc-porcelanato-transicion-umbral-cotizacion.html",
       "asset": "assets/articles/dec30-es.webp",
       "sourceAsset": "assets/articles/mexico-spc-porcelanato-transicion-umbral.svg",
