@@ -8,10 +8,10 @@
     --line: rgba(91, 64, 46, 0.16);
     --line-strong: rgba(91, 64, 46, 0.3);
     --text: #392a21;
-    --muted: rgba(72, 53, 43, 0.7);
-    --muted-strong: rgba(57, 42, 33, 0.86);
-    --brand: #6f4e37;
-    --brand-soft: #9a6d4d;
+    --muted: #523b2e;
+    --muted-strong: rgba(57, 42, 33, 0.92);
+    --brand: #5f412c;
+    --brand-soft: #6f4e37;
     --brand-fade: rgba(111, 78, 55, 0.1);
     --brand-glow: rgba(111, 78, 55, 0.2);
     --accent: #8a5a3b;

@@ -32,7 +32,8 @@
   {
     "file": "are-wpc-wall-panels-soundproof.html",
     "families": [
-      "wpc-wall-panels"
+      "wpc-wall-panels",
+      "acoustic-wall-panels"
     ]
   },
   {
@@ -657,7 +658,8 @@
   {
     "file": "peru-spc-flooring-bedroom-acoustic-questions.html",
     "families": [
-      "spc-flooring"
+      "spc-flooring",
+      "acoustic-wall-panels"
     ]
   },
   {
@@ -934,7 +936,7 @@
   {
     "file": "self-adhesive-grooved-wall-panel-buyer-guide.html",
     "families": [
-      "general-procurement"
+      "wall-stickers"
     ]
   },
   {
@@ -1073,7 +1075,8 @@
   {
     "file": "uae-wpc-wall-panels-acoustic-report-assembly.html",
     "families": [
-      "wpc-wall-panels"
+      "wpc-wall-panels",
+      "acoustic-wall-panels"
     ]
   },
   {

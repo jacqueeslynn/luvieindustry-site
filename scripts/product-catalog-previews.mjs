@@ -6,10 +6,11 @@ const copy={en:'Catalogue detail — open the source page. Illustrations and pri
 const asset=(f,p)=>`/assets/catalogs/details/${f.id}-${p}.jpg`;
 export function applyCatalogPreviews(root){
  fs.mkdirSync(path.join(root,'assets/catalogs/details'),{recursive:true});
- for(const f of families.filter(f=>f.id!=='pvc-wall-panels')){
+ for(const f of families.filter(f=>f.id!=='pvc-wall-panels'&&f.catalog)){
+  const pdfPath=path.join(root,'assets/catalogs',f.catalog);
   for(const p of new Set(f.children.map(c=>parseInt(c.page)))){
    const target=path.join(root,asset(f,p));
-   if(!fs.existsSync(target))execFileSync('pdftoppm',['-f',String(p),'-l',String(p),'-singlefile','-scale-to','1100','-jpeg','-jpegopt','quality=85',path.join(root,'assets/catalogs',f.catalog),target.slice(0,-4)]);
+   if(!fs.existsSync(target)&&fs.existsSync(pdfPath))execFileSync('pdftoppm',['-f',String(p),'-l',String(p),'-singlefile','-scale-to','1100','-jpeg','-jpegopt','quality=85',pdfPath,target.slice(0,-4)]);
   }
   for(const l of locales){const prefix=l==='en'?'':l+'/';
    const preview=(p)=>`<!-- catalog-detail:start --><figure class="catalog-detail"><a href="/assets/catalogs/${f.catalog}#page=${p}"><img src="${asset(f,p)}" alt="${f.name[l]} · PDF ${p}" width="1100" height="1100" loading="lazy"></a><figcaption>${copy[l]}</figcaption></figure><!-- catalog-detail:end -->`;
