@@ -84,7 +84,7 @@ const analytics=baseline.match(/<script>!function\(f,b,e,v,n,t,s\)[\s\S]*?gtag\(
 if(!analytics)throw Error('Existing analytics block not found');
 for(const l of locales){
  const archive=path.join(root,prefix(l),'articles/index.html');let a=fs.readFileSync(archive,'utf8');
- const links=`<!-- product-series-nav:start --><nav class="series-product-nav"><a href="${href(l,'/products/')}">${labels[l].series}</a> · ${families.map(f=>`<a href="${href(l,`/products/${f.id}.html`)}">${f.name[l]}</a>`).join(' · ')}</nav><!-- product-series-nav:end -->`;
+ const links=`<!-- product-series-nav:start --><nav class="series-product-nav"><a href="${href(l,'/products/')}">${labels[l].series}</a> · ${[...families.map(f=>`<a href="${href(l,`/products/${f.id}.html`)}">${f.name[l]}</a>`),...featuredWallDetails(l).map(d=>`<a href="${href(l,d.route)}">${d.title}</a>`)].join(' · ')}</nav><!-- product-series-nav:end -->`;
  if(a.includes('<!-- product-series-nav:start -->'))a=a.replace(/<!-- product-series-nav:start -->[\s\S]*?<!-- product-series-nav:end -->/,links);else a=a.replace('</header>',links+'</header>');
  if(!a.includes('/assets/product-series.css'))a=a.replace('</head>',assets+'</head>');fs.writeFileSync(archive,a);
  for(const route of newRoutes.filter(r=>l==='en'?!/^\/(es|pt-br|ar)\//.test(r):r.startsWith('/'+l+'/'))){const file=path.join(root,route.endsWith('/')?route+'index.html':route);let h=fs.readFileSync(file,'utf8');if(!h.includes('G-VCLMP6Q5KJ'))h=h.replace('</head>',analytics+'<link rel="stylesheet" href="/assets/inquiry-path.css"></head>');
