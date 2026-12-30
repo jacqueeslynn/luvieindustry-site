@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750" role="img" aria-labelledby="t d">
+<title id="t">Corte esquemático do nicho da lava-louças</title><desc id="d">Camadas de piso, vão do aparelho e caminho de retirada, sem escala.</desc>
+<defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#f8f1e8"/><stop offset="1" stop-color="#eadbc8"/></linearGradient><linearGradient id="steel" x2="1" y2="1"><stop stop-color="#dfe4e3"/><stop offset=".5" stop-color="#879294"/><stop offset="1" stop-color="#e7e9e4"/></linearGradient></defs>
+<rect width="1200" height="750" fill="url(#bg)"/><text x="62" y="74" font-family="Arial" font-size="22" letter-spacing="3" fill="#89654d">GUIA DE COMPRA · COZINHA</text><text x="62" y="125" font-family="Georgia" font-size="42" fill="#392a21">Altura no nicho e rota de manutenção</text>
+<rect x="170" y="195" width="550" height="56" rx="8" fill="#6b4c39"/><rect x="190" y="251" width="505" height="30" fill="#b69b78"/><text x="245" y="230" font-family="Arial" font-size="20" fill="#fff">BANCADA / MARCENARIA</text>
+<rect x="280" y="298" width="370" height="265" rx="12" fill="url(#steel)" stroke="#675448" stroke-width="4"/><rect x="304" y="325" width="322" height="207" rx="8" fill="#c9ceca"/><path d="M335 368h260M335 401h260" stroke="#7a8585" stroke-width="4"/><circle cx="451" cy="548" r="12" fill="#392a21"/><circle cx="563" cy="548" r="12" fill="#392a21"/>
+<rect x="110" y="564" width="790" height="34" fill="#b98c59"/><path d="M110 564h790" stroke="#5e402d" stroke-width="6"/><rect x="110" y="598" width="790" height="14" fill="#6e8191"/>
+<path d="M905 560h150v45H905" fill="#9f7859"/><path d="M925 560v-55h110v55" fill="none" stroke="#9f7859" stroke-width="14"/><path d="M815 478h255" stroke="#1b7460" stroke-width="8" stroke-dasharray="15 12"/><path d="m1060 455 28 23-28 23" fill="none" stroke="#1b7460" stroke-width="8"/>
+<g font-family="Arial" font-size="20" fill="#392a21"><text x="760" y="324">VÃO LIVRE</text><text x="760" y="351">medir no ponto</text><text x="760" y="378">mais baixo</text><text x="930" y="640">PERFIL / TRANSIÇÃO</text><text x="123" y="645">PISO ACABADO</text><text x="790" y="444" fill="#1b7460">TRAJETO DE RETIRADA</text></g>
+<path d="M735 330h-55M889 628h20M204 622v-20" stroke="#392a21" stroke-width="3"/>
+<rect x="70" y="678" width="1060" height="1" fill="#c7ae96"/><text x="70" y="714" font-family="Arial" font-size="18" fill="#675448">Esquema conceitual · não está em escala · confirmar medidas no manual do aparelho</text>
+</svg>

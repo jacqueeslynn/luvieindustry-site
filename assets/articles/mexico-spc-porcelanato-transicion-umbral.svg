@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750" role="img" aria-labelledby="t d">
+<title id="t">Sección conceptual de transición entre SPC y porcelanato</title><desc id="d">Dos acabados, una referencia común y un perfil de transición ilustrados sin escala.</desc>
+<defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#f8f1e8"/><stop offset="1" stop-color="#eadbc8"/></linearGradient></defs>
+<rect width="1200" height="750" fill="url(#bg)"/><text x="62" y="74" font-family="Arial" font-size="22" letter-spacing="3" fill="#89654d">GUÍA DE COMPRA · UMBRAL</text><text x="62" y="125" font-family="Georgia" font-size="42" fill="#392a21">Dos acabados · una cota común</text>
+<rect x="155" y="500" width="425" height="42" fill="#89613f"/><path d="M155 501h425" stroke="#392a21" stroke-width="5"/><rect x="155" y="542" width="425" height="60" fill="#a9957d"/>
+<rect x="620" y="455" width="425" height="42" fill="#ded8cc" stroke="#a9a092" stroke-width="2"/><path d="M620 455h425" stroke="#392a21" stroke-width="5"/><rect x="620" y="497" width="425" height="105" fill="#c4b8a9"/>
+<path d="M580 500h26l14-45v42h-14v14h-26z" fill="#b57853" stroke="#65452f" stroke-width="4"/>
+<path d="M150 625h900" stroke="#1b7460" stroke-width="5" stroke-dasharray="12 10"/><circle cx="155" cy="625" r="8" fill="#1b7460"/><circle cx="1045" cy="625" r="8" fill="#1b7460"/>
+<g font-family="Arial" fill="#392a21" font-size="23"><text x="270" y="475">SPC</text><text x="768" y="430">PORCELANATO</text><text x="484" y="564">PERFIL</text><text x="464" y="666" fill="#1b7460">DATUM COMÚN</text></g>
+<rect x="70" y="678" width="1060" height="1" fill="#c7ae96"/><text x="70" y="714" font-family="Arial" font-size="18" fill="#675448">Esquema conceptual · no está a escala · cotas del proyecto por verificar</text>
+</svg>
