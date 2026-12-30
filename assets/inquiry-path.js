@@ -36,3 +36,24 @@
     form.querySelector('input[required]')?.focus();
   }
 })();
+
+// GA4 outbound & contact click tracking on homepages (contact clicks are NOT counted as confirmed leads).
+(() => {
+  if (window.__luvieOutboundTracked) return;
+  window.__luvieOutboundTracked = true;
+  document.addEventListener('click', event => {
+    const a = event.target?.closest?.('a[href]');
+    if (!a || typeof window.gtag !== 'function') return;
+    const href = a.getAttribute('href') || '';
+    const lang = document.documentElement.lang || 'en';
+    const pagePath = location.pathname;
+    if (/wa\.me\//i.test(href)) {
+      window.gtag('event', 'whatsapp_click', {page_path: pagePath, content_language: lang, link_url: href.slice(0, 120)});
+    } else if (/^mailto:/i.test(href)) {
+      window.gtag('event', 'email_click', {page_path: pagePath, content_language: lang});
+    } else if (/facebook\.com|instagram\.com|youtube\.com|linkedin\.com/i.test(href)) {
+      const net = /facebook/i.test(href) ? 'facebook' : /instagram/i.test(href) ? 'instagram' : /youtube/i.test(href) ? 'youtube' : 'linkedin';
+      window.gtag('event', 'social_click', {social_network: net, page_path: pagePath, content_language: lang});
+    }
+  });
+})();

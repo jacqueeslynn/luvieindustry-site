@@ -57,3 +57,24 @@ for(const section of document.querySelectorAll('#buying-guides')){
     }
   });
 })();
+
+// GA4 outbound & contact click tracking (contact clicks are NOT counted as confirmed leads).
+(function () {
+  if (window.__luvieOutboundTracked) return;
+  window.__luvieOutboundTracked = true;
+  document.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a || typeof window.gtag !== 'function') return;
+    var href = a.getAttribute('href') || '';
+    var lang = document.documentElement.lang || 'en';
+    var pagePath = location.pathname;
+    if (/wa\.me\//i.test(href)) {
+      window.gtag('event', 'whatsapp_click', {page_path: pagePath, content_language: lang, link_url: href.slice(0, 120)});
+    } else if (/^mailto:/i.test(href)) {
+      window.gtag('event', 'email_click', {page_path: pagePath, content_language: lang});
+    } else if (/facebook\.com|instagram\.com|youtube\.com|linkedin\.com/i.test(href)) {
+      var net = /facebook/i.test(href) ? 'facebook' : /instagram/i.test(href) ? 'instagram' : /youtube/i.test(href) ? 'youtube' : 'linkedin';
+      window.gtag('event', 'social_click', {social_network: net, page_path: pagePath, content_language: lang});
+    }
+  });
+})();
