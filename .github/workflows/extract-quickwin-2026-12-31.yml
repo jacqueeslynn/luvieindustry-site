@@ -1,0 +1,40 @@
+name: Extract quickwin package 2026-12-31
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract package to repository root and commit
+        run: |
+          set -euo pipefail
+          test -f luvie-quickwin-2026-12-31.zip
+          mkdir -p /tmp/quickwin-extract
+          unzip -o -q luvie-quickwin-2026-12-31.zip -d /tmp/quickwin-extract
+          echo "Extracted file count:"
+          find /tmp/quickwin-extract -type f | wc -l
+          find /tmp/quickwin-extract -type f | sort | head -50
+          SRC=/tmp/quickwin-extract
+          entries=$(find "$SRC" -mindepth 1 -maxdepth 1 | wc -l)
+          dirs=$(find "$SRC" -mindepth 1 -maxdepth 1 -type d | wc -l)
+          if [ "$entries" -eq 1 ] && [ "$dirs" -eq 1 ]; then
+            SRC=$(find "$SRC" -mindepth 1 -maxdepth 1 -type d)
+            echo "Unwrapping single top-level folder: $SRC"
+          fi
+          cp -a "$SRC"/. .
+          rm -f luvie-quickwin-2026-12-31.zip
+          rm -f .github/workflows/extract-quickwin-2026-12-31.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          echo "Changed file count:"
+          git diff --cached --name-only | wc -l
+          git diff --cached --stat | tail -5
+          git commit -m "Apply Luvie quickwin changes"
+          git push origin HEAD:main
